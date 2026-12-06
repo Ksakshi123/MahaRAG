@@ -1,0 +1,2 @@
+# MahaRAG
+Multilingual Indic RAG
