@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+indexes/faiss_index/*
+indexes/bm25_index/*
+!indexes/faiss_index/.gitkeep
+!indexes/bm25_index/.gitkeep

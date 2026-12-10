@@ -1,0 +1,13 @@
+{
+  "schemes": [
+    {"scheme_id": "PM-KISAN", "name": "Pradhan Mantri Kisan Samman Nidhi", "aliases": ["PM-KISAN", "PM KISAN", "Kisan Samman Nidhi", "पीएम-किसान", "पीएम किसान", "प्रधानमंत्री किसान सम्मान निधि", "किसान सम्मान निधि"]},
+    {"scheme_id": "PMFBY", "name": "Pradhan Mantri Fasal Bima Yojana", "aliases": ["PMFBY", "Pradhan Mantri Fasal Bima Yojana", "crop insurance", "पीएमएफबीवाई", "फसल बीमा", "प्रधानमंत्री फसल बीमा योजना"]},
+    {"scheme_id": "KCC", "name": "Kisan Credit Card", "aliases": ["KCC", "Kisan Credit Card", "किसान क्रेडिट कार्ड", "शेतकरी क्रेडिट कार्ड", "प्रधानमंत्री किसान क्रेडिट कार्ड"]},
+    {"scheme_id": "PM-KUSUM", "name": "Pradhan Mantri Kisan Urja Suraksha evam Utthan Mahabhiyan", "aliases": ["PM-KUSUM", "PM KUSUM", "KUSUM", "पीएम कुसुम", "पीएम-कुसुम", "कुसुम", "शेतकरी ऊर्जा सुरक्षा", "प्रधानमंत्री किसान ऊर्जा सुरक्षा एवं उत्थान महाभियान"]},
+    {"scheme_id": "SOIL-HEALTH", "name": "Soil Health Card Scheme", "aliases": ["Soil Health Card", "SHC", "Soil Health", "मृदा स्वास्थ्य कार्ड", "माती आरोग्य कार्ड", "मृदा आरोग्य"]},
+    {"scheme_id": "E-NAM", "name": "National Agriculture Market (e-NAM)", "aliases": ["e-NAM", "eNAM", "National Agriculture Market", "ई-नाम", "राष्ट्रीय कृषी बाजार", "कृषी बाजार"]},
+    {"scheme_id": "PM-SHRI", "name": "PM SHRI Schools for Rising India", "aliases": ["PM SHRI", "PM SHRI Schools", "PM Schools for Rising India", "पीएम श्री", "पीएम स्कूल्स फॉर राइजिंग इंडिया", "प्रधानमंत्री श्री स्कूल्स"]},
+    {"scheme_id": "NIPUN", "name": "NIPUN Bharat Mission", "aliases": ["NIPUN Bharat", "NIPUN", "Foundational Literacy and Numeracy", "FLN", "निपुण भारत", "फाउंडेशनल लिटरेसी", "निपुण भारत मिशन"]},
+    {"scheme_id": "PM-POSHAN", "name": "Pradhan Mantri Poshan Shakti Nirman", "aliases": ["PM POSHAN", "PM-Poshan", "Mid-Day Meal Scheme", "National Programme of Mid-Day Meal", "पीएम पोषण", "दुपार का भोजन", "मिड-डे मील", "प्रधानमंत्री पोषण शक्ति निर्माण"]}
+  ]
+}
